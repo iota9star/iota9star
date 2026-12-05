@@ -1,8 +1,8 @@
-# 🧭 iota9star — exploring every layer, one iota at a time
+# 📡 iota9star — full-stack builder, iota by iota
 
 **Full Stack Developer** 🧑‍💻 · **Rust & Java Backend** 🦀☕ · **Product Mindset** 🎯
 
-Some people climb one mountain; I like descending into each layer of the stack — from Rust services that hold their latency tails to Flutter apps that feel at home on a phone or behind a TV remote 📺 — and finding the smallest change that makes the biggest difference ✨
+I build things that earn their keep ⚡ — Rust & Java services that stay calm under load, Flutter clients that feel at home on a phone or behind a TV remote 📺, and small sharp tools that make humans and AI agents equally productive.
 
 ![viewcount](https://count.getloli.com/get/@iota9star?theme=rule34)
 
@@ -10,18 +10,19 @@ Some people climb one mountain; I like descending into each layer of the stack �
 
 ## 👨‍💻 About Me
 
-Hi, I'm **iota9star** — an *iota* is the smallest possible unit, and that's my unit of engineering: small, deliberate changes that compound into systems people rely on 📈
-By day I build **Rust (Axum)** and **Java (Spring)** backends that stay boring under pressure — predictable latency, observable behavior, honest errors 🧱 By night I shape **Flutter** clients for phones and TVs 📱, React / Vue frontends that get out of the user's way 🪄, and lately a growing shelf of AI-first CLI tools 🤖
-Open source is where I live: 20 packages under the [fluttercandies](https://github.com/fluttercandies) umbrella 🍬, a bangumi client its 1,394 stargazers clearly love 🌸, and signal-graph experiments with the [void-signals](https://github.com/void-signals) crew 📡
-Off the clock you'll find me tracing value flows across BTC / EVM / IC ⛓️ or hunting this season's bangumi 🍙
+Hi, I'm **iota9star** 👋 — an *iota* is the smallest unit there is, and it's also my engineering unit: tiny, deliberate changes that compound into systems people actually rely on 📈
+On the backend I speak fluent **Rust (Axum)** and **Java (Spring)** 🦀☕ — predictable latency, observable behavior, honest errors. On the frontend I shape **Flutter** apps for phones and TVs 📱 plus React / Vue views that get out of the user's way 🪄
+Open source is home turf 🍬: 20 packages under the [fluttercandies](https://github.com/fluttercandies) umbrella, a bangumi client its 1,394 stargazers clearly love 🌸, and signal-graph experiments with the [void-signals](https://github.com/void-signals) crew 📡
+Lately I've been building **for the agents too** 🤖 — goal ledgers, OTP CLIs, and a lossless data notation where deterministic output is the whole point.
+Off the clock: tracing value flows across BTC / EVM / IC ⛓️ and hunting this season's bangumi 🍙
 
 ## 🎯 What I Do
 
-- 🦀 **High-performance backends** — Rust + Axum and Java + Spring microservices that fail gracefully and scale loudly
-- 📱 **Cross-platform clients** — Flutter for mobile and TV, React / Vue for the web, Kotlin for native Android
-- 🤖 **AI-native tooling** — I build *for* the agents too: goal ledgers, OTP CLIs, and a schema-tight data notation
+- 🦀 **High-performance backends** — Axum & Spring microservices that fail gracefully and scale loudly
+- 📱 **Cross-platform clients** — Flutter for mobile + TV, React / Vue for the web, Kotlin for native Android
+- 🤖 **AI-native tooling** — CLI companions designed so agents and humans read the same output
 - ⛓️ **Web3 engineering** — BTC, EVM, and the Internet Computer, from wallet to wire
-- 🍬 **Open source maintenance** — 20 Flutter packages powering the [fluttercandies](https://github.com/fluttercandies) ecosystem
+- 🍬 **Ecosystem maintenance** — 20 Flutter packages powering the [fluttercandies](https://github.com/fluttercandies) community
 
 ## 🛠️ Tech Stack
 
@@ -35,16 +36,17 @@ Off the clock you'll find me tracing value flows across BTC / EVM / IC ⛓️ or
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=black)
 
 **🤖 AI & ⛓️ Web3**  
-🤖 Agents & assistants · 🧠 Quality-first AI workflows · ![BTC](https://img.shields.io/badge/BTC-F7931A?style=flat&logo=bitcoin&logoColor=white) ![EVM](https://img.shields.io/badge/EVM-3C3C3D?style=flat&logo=ethereum&logoColor=white) ![IC](https://img.shields.io/badge/IC-3B00B9?style=flat)
+🤖 Agents & code assistants · 🧠 Quality-first AI workflows · ![BTC](https://img.shields.io/badge/BTC-F7931A?style=flat&logo=bitcoin&logoColor=white) ![EVM](https://img.shields.io/badge/EVM-3C3C3D?style=flat&logo=ethereum&logoColor=white) ![IC](https://img.shields.io/badge/IC-3B00B9?style=flat)
 
 ## 📊 Quick Stats
 
-- ⭐ **1,832 stars** across the 24 featured repositories below — 1.8K+ and counting
-- 🌸 **[mikan_flutter](https://github.com/iota9star/mikan_flutter)** leads the pack at **1,394 ⭐** — 76% of everything I've starred for others
-- 🦀 **[fjs](https://github.com/fluttercandies/fjs)** is the fastest climber — **115 ⭐** and rising
-- 📺 **[dpad](https://github.com/fluttercandies/dpad)** puts Flutter on the big screen at **59 ⭐**
+- ⭐ **1,833 stars** across the 24 featured repositories below — refreshed daily 🔄
+- 🌸 **[mikan_flutter](https://github.com/iota9star/mikan_flutter)** is the flagship at **1,394 ⭐** — 76% of the total, all on its own
+- 🦀 **[fjs](https://github.com/fluttercandies/fjs)** — a JS engine inside Flutter — rolls at **115 ⭐** and still climbing
+- 📺 **[dpad](https://github.com/fluttercandies/dpad)** just crossed the **60 ⭐** line, putting Flutter on the big screen
+- 🪢 **[json_dart](https://github.com/fluttercandies/json_dart) & [void_signals](https://github.com/void-signals/void_signals)** are neck-and-neck at **24 ⭐** each — serialization vs. signal graphs
 - 🍬 **20 packages** contributed to the [fluttercandies](https://github.com/fluttercandies) family
-- 📦 **100+ public repositories** and a contribution skyline above that keeps growing 🏙️
+- 📦 **100+ public repositories** and a contribution skyline that keeps growing 🏙️
 
 <table>
 <tr>
@@ -57,13 +59,13 @@ Off the clock you'll find me tracing value flows across BTC / EVM / IC ⛓️ or
 </tr>
 </table>
 
-And the star history of the top five ⤵️ — watch mikan_flutter's curve take off 🚀
+Star history of the top five ⤵️ — watch mikan_flutter's curve take off 🚀
 
 [![Star History Chart](https://api.star-history.com/svg?repos=iota9star/mikan_flutter,fluttercandies/fjs,fluttercandies/dpad,iota9star/sakura-dmhy,iota9star/kisssub&type=Date&legend=bottom)](https://star-history.com/#iota9star/mikan_flutter&fluttercandies/fjs&fluttercandies/dpad&iota9star/sakura-dmhy&iota9star/kisssub)
 
 ## 🔥 Featured Projects
 
-**1.8K+ ⭐ across 24 projects — sorted by popularity, every card clickable 👇**
+**1,833 ⭐ across 24 projects — sorted by popularity, every card clickable 👇**
 
 <table>
 <tr>
@@ -118,27 +120,27 @@ And the star history of the top five ⤵️ — watch mikan_flutter's curve take
 
 ## 🏆 Highlights
 
-- 🌸 **[mikan_flutter](https://github.com/iota9star/mikan_flutter)** — the flagship Mikan Project client: bangumi tracking, RSS subscriptions, and a UI tuned for phones and TVs (1,394 ⭐)
-- 🦀 **[fjs](https://github.com/fluttercandies/fjs)** — a high-performance JavaScript runtime for Flutter, built on Rust + QuickJS: hot code inside a native shell (115 ⭐)
-- 📺 **[dpad](https://github.com/fluttercandies/dpad)** — D-pad focus navigation that makes Flutter TV apps feel first-class, as simple as native Android (59 ⭐)
-- 📡 **[void_signals](https://github.com/void-signals/void_signals)** — fine-grained signal reactivity for Dart & Flutter, based on alien-signals (24 ⭐)
-- 🤖 **The AI-first trio** — [goal](https://github.com/fluttercandies/goal) (idempotent goal ledger), [toto](https://github.com/fluttercandies/toto) (TOTP/HOTP CLI), and [lon](https://github.com/fluttercandies/lon) (canonical, lossless data notation) — tools where agents and humans read the same deterministic output
-- 🌏 **Anime resource tooling** — [sakura-dmhy](https://github.com/iota9star/sakura-dmhy) and [kisssub](https://github.com/iota9star/kisssub) keep the community's resources flowing (37 ⭐ & 34 ⭐)
-- 🍬 **fluttercandies core contributor** — caching ([kache](https://github.com/fluttercandies/kache)), concurrency ([f_limit](https://github.com/fluttercandies/f_limit)), routing ([dash_router](https://github.com/fluttercandies/dash_router)), state ([seeko](https://github.com/fluttercandies/seeko)), errors ([resx](https://github.com/fluttercandies/resx)) and 15 more
+- 🌸 **[mikan_flutter](https://github.com/iota9star/mikan_flutter)** — the beloved Mikan Project client: bangumi tracking, RSS subscriptions, and a UI tuned for phones *and* TVs (1,394 ⭐)
+- 🦀 **[fjs](https://github.com/fluttercandies/fjs)** — run real JavaScript inside Flutter, powered by Rust + QuickJS: hot code in a native shell (115 ⭐)
+- 📺 **[dpad](https://github.com/fluttercandies/dpad)** — D-pad focus navigation that makes Flutter TV apps feel first-class, as easy as native Android (60 ⭐)
+- 🌏 **Anime resource tooling** — [sakura-dmhy](https://github.com/iota9star/sakura-dmhy) (37 ⭐) and [kisssub](https://github.com/iota9star/kisssub) (34 ⭐) keep the community's resources flowing
+- 📡 **[void_signals](https://github.com/void-signals/void_signals)** — fine-grained signal reactivity for Dart & Flutter, inspired by alien-signals (24 ⭐)
+- 🤖 **The agent-first trio** — [goal](https://github.com/fluttercandies/goal) (idempotent goal ledger), [toto](https://github.com/fluttercandies/toto) (TOTP/HOTP CLI), and [lon](https://github.com/fluttercandies/lon) (lossless data notation): deterministic output for humans *and* machines
+- 🍬 **fluttercandies core work** — caching ([kache](https://github.com/fluttercandies/kache)), concurrency ([f_limit](https://github.com/fluttercandies/f_limit)), routing ([dash_router](https://github.com/fluttercandies/dash_router)), state ([seeko](https://github.com/fluttercandies/seeko)), errors ([resx](https://github.com/fluttercandies/resx)) — and 15 more
 
 ## 💡 Quote of the Moment
 
-> 🕳️ *"踏向还未知的深渊，去寻找诡谲的答案。"*
-> — *南岐 · 《盗墓笔记·无尽人间》* · via [Hitokoto](https://hitokoto.cn)
+> 🪞 *"人性一个最特别的弱点就是：在意别人如何看待自己。"*
+> — *亚瑟・叔本华 (Arthur Schopenhauer)* · via [Hitokoto](https://hitokoto.cn)
 
-*Step toward the still-unknown abyss, to seek elusive answers.* Every gnarly bug feels exactly like this — and the descent is the fun part 🔦
+*"One of the strangest weaknesses of human nature is caring how others see you."* Solid engineering advice too — ship for the users, not for the applause 👏
 
 ## 💭 Philosophy
 
 - ⚡ **Latency is a feature** — users feel every millisecond, so I count mine
 - 🧱 **Boring is beautiful** — explicit types, honest tests, zero clever traps
-- 🔦 **Descend anyway** — the unknown abyss hides the answers; carry logs as your torch
-- 🪜 **Think in iotas** — small steps, compounded daily, become big systems ✨
+- 🪜 **Think in iotas** — small steps, compounded daily, become big systems
+- 🎯 **Users over applause** — the audience Schopenhauer warned about doesn't click deploy; users do
 - 🤖 **AI as a colleague** — delegate the toil, review like it's your own PR
 - 🌱 **Learn in public** — every package shipped is a lesson shared
 
@@ -149,4 +151,4 @@ And the star history of the top five ⤵️ — watch mikan_flutter's curve take
 - ⛏️ Juejin: [Blog](https://juejin.cn/user/1591748568562829)
 - 🐙 GitHub: [@iota9star](https://github.com/iota9star)
 
-Thanks for scrolling this far — may your builds be green, your pagers silent, and your star charts keep curving upward 📈🌟
+Thanks for scrolling this far — may your builds be green, your pagers silent, and your star charts keep curving upward 📈✨
