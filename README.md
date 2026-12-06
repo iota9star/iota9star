@@ -2,25 +2,31 @@
 
 ![](https://count.getloli.com/get/@iota9star?theme=rule34)
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6CE4C4&center=true&vCenter=true&width=640&lines=Full-Stack+Developer;Rust+%2F+Java+Backend+Engineer;Flutter+%26+Cross-Platform+Craftsman;AI-Powered+Workflow+Builder;Product+Mindset+%F0%9F%9A%80)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=640&lines=Full-Stack+Developer;Rust+%26+Java+Backend;Flutter+Cross-Platform+Craftsman;AI-Augmented+Workflow+Builder;Web3+Explorer;Product+Mindset+%F0%9F%9A%80)
 
 Building digital experiences across the stack — from high-performance backends to elegant frontends. 🚀
 
 ## 👨‍💻 About Me
 
-Hi, I'm **iota9star** — a full-stack developer who refuses to pick a lane. 🛤️
+Hi, I'm **iota9star** — a full-stack developer who likes the whole board, not just one square. ♟️
 
-I spend my days designing microservices in Rust and Java, my evenings polishing cross-platform UIs with Flutter, and my in-between hours wiring AI assistants into everything I build. 🤖 If it ships to real users, I care about it: the cold-start latency, the pixel that's off by one, the error message nobody should ever have to read twice.
+By day I design microservices in Rust and Java; by night I shape cross-platform UIs with Flutter; and in every spare moment I'm wiring AI agents into the way I work. 🤖 Details are the product to me: the cold-start you don't notice, the pixel that sits exactly where it should, the error message you never have to read twice.
 
-I'm a core member of the **fluttercandies** collective, where I maintain a growing family of open-source Flutter packages — caching, routing, JSON, layout, you name it. 🍬 When I'm not pushing commits, I'm probably tracking the latest anime season with tools I built myself. 📺
+I'm a core member of the **fluttercandies** collective 🍬, where I maintain a growing family of open-source Dart & Flutter packages — caching, routing, JSON, layout, constraints and more. Off the keyboard I'm probably tracking the new anime season with tools I built for exactly that. 📺
 
 ## 🎯 What I Do
 
-- ⚙️ **Backend Engineering** — high-performance services with Axum & Rust, battle-tested systems with Spring & Java, orchestrated as microservices
-- 📱 **Cross-Platform Apps** — Flutter-first product development, with React, Vue, Android and native touches where they shine
-- 🧩 **Open-Source Packages** — authoring and maintaining reusable Dart/Flutter libraries for the community
-- 🤖 **AI-Augmented Development** — agents, code assistants, and quality-focused AI workflows baked into daily engineering
-- ⛓️ **Web3 Exploration** — building and reading the chain: BTC, EVM, and Internet Computer
+- ⚙️ **Backend Engineering** — Axum & Rust for speed, Spring & Java for muscle, orchestrated as microservices
+- 📱 **Cross-Platform Apps** — Flutter-first product work, with React, Vue and Android where they shine
+- 🧩 **Open-Source Packages** — authoring small, sharp Dart/Flutter libraries the community can lean on
+- 🤖 **AI-Augmented Development** — agents, code assistants and quality-first AI workflows in daily engineering
+- ⛓️ **Web3 Exploration** — reading and building the chain: BTC, EVM and Internet Computer
+
+## 🧭 Now
+
+- 🌱 Growing the fluttercandies package garden — one focused library at a time
+- 🛰️ Exploring fine-grained reactivity with [void_signals](https://github.com/void-signals/void_signals)
+- 🤖 Deepening agentic workflows: from "AI helps me type" to "AI helps me think"
 
 ## 🛠️ Tech Stack
 
@@ -42,60 +48,49 @@ I'm a core member of the **fluttercandies** collective, where I maintain a growi
 
 ## 📊 Quick Stats
 
-![iota9star's GitHub stats](https://github-readme-stats.vercel.app/api?username=iota9star&show_icons=true&count_private=true&theme=tokyonight&hide_border=true) ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=iota9star&layout=compact&theme=tokyonight&hide_border=true)
+![iota9star's GitHub stats](https://github-readme-stats.vercel.app/api?username=iota9star&show_icons=true&count_private=true&theme=onedark&hide_border=true) ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=iota9star&layout=compact&theme=onedark&hide_border=true)
 
 ⭐ **1.8K+ stars** across featured projects · 📦 **20+ published packages** · 🌍 shipping to real users every day
 
 ## 🔥 Featured Projects
 
-[![mikan_flutter](https://github-readme-stats.vercel.app/api/pin/?username=iota9star&repo=mikan_flutter&theme=tokyonight&hide_border=true)](https://github.com/iota9star/mikan_flutter) [![fjs](https://github-readme-stats.vercel.app/api/pin/?username=fluttercandies&repo=fjs&theme=tokyonight&hide_border=true)](https://github.com/fluttercandies/fjs)
+Sorted by stars — the community's favorites first. ✨
 
 <table>
 <tr>
 <td align="center"><a href="https://github.com/iota9star/mikan_flutter"><img src="https://gh-card.dev/repos/iota9star/mikan_flutter.svg" alt="iota9star/mikan_flutter" /></a></td>
 <td align="center"><a href="https://github.com/fluttercandies/fjs"><img src="https://gh-card.dev/repos/fluttercandies/fjs.svg" alt="fluttercandies/fjs" /></a></td>
-</tr>
-<tr>
+</tr><tr>
 <td align="center"><a href="https://github.com/fluttercandies/dpad"><img src="https://gh-card.dev/repos/fluttercandies/dpad.svg" alt="fluttercandies/dpad" /></a></td>
 <td align="center"><a href="https://github.com/iota9star/sakura-dmhy"><img src="https://gh-card.dev/repos/iota9star/sakura-dmhy.svg" alt="iota9star/sakura-dmhy" /></a></td>
-</tr>
-<tr>
+</tr><tr>
 <td align="center"><a href="https://github.com/iota9star/kisssub"><img src="https://gh-card.dev/repos/iota9star/kisssub.svg" alt="iota9star/kisssub" /></a></td>
 <td align="center"><a href="https://github.com/fluttercandies/json_dart"><img src="https://gh-card.dev/repos/fluttercandies/json_dart.svg" alt="fluttercandies/json_dart" /></a></td>
-</tr>
-<tr>
+</tr><tr>
 <td align="center"><a href="https://github.com/void-signals/void_signals"><img src="https://gh-card.dev/repos/void-signals/void_signals.svg" alt="void-signals/void_signals" /></a></td>
 <td align="center"><a href="https://github.com/fluttercandies/hora"><img src="https://gh-card.dev/repos/fluttercandies/hora.svg" alt="fluttercandies/hora" /></a></td>
-</tr>
-<tr>
+</tr><tr>
 <td align="center"><a href="https://github.com/fluttercandies/f_limit"><img src="https://gh-card.dev/repos/fluttercandies/f_limit.svg" alt="fluttercandies/f_limit" /></a></td>
 <td align="center"><a href="https://github.com/fluttercandies/flexbox_layout"><img src="https://gh-card.dev/repos/fluttercandies/flexbox_layout.svg" alt="fluttercandies/flexbox_layout" /></a></td>
-</tr>
-<tr>
+</tr><tr>
 <td align="center"><a href="https://github.com/fluttercandies/env2dart"><img src="https://gh-card.dev/repos/fluttercandies/env2dart.svg" alt="fluttercandies/env2dart" /></a></td>
 <td align="center"><a href="https://github.com/fluttercandies/svgo"><img src="https://gh-card.dev/repos/fluttercandies/svgo.svg" alt="fluttercandies/svgo" /></a></td>
-</tr>
-<tr>
+</tr><tr>
 <td align="center"><a href="https://github.com/fluttercandies/dotrix"><img src="https://gh-card.dev/repos/fluttercandies/dotrix.svg" alt="fluttercandies/dotrix" /></a></td>
 <td align="center"><a href="https://github.com/fluttercandies/resx"><img src="https://gh-card.dev/repos/fluttercandies/resx.svg" alt="fluttercandies/resx" /></a></td>
-</tr>
-<tr>
+</tr><tr>
 <td align="center"><a href="https://github.com/fluttercandies/dash_router"><img src="https://gh-card.dev/repos/fluttercandies/dash_router.svg" alt="fluttercandies/dash_router" /></a></td>
 <td align="center"><a href="https://github.com/fluttercandies/meld"><img src="https://gh-card.dev/repos/fluttercandies/meld.svg" alt="fluttercandies/meld" /></a></td>
-</tr>
-<tr>
+</tr><tr>
 <td align="center"><a href="https://github.com/fluttercandies/seeko"><img src="https://gh-card.dev/repos/fluttercandies/seeko.svg" alt="fluttercandies/seeko" /></a></td>
 <td align="center"><a href="https://github.com/fluttercandies/pixa"><img src="https://gh-card.dev/repos/fluttercandies/pixa.svg" alt="fluttercandies/pixa" /></a></td>
-</tr>
-<tr>
+</tr><tr>
 <td align="center"><a href="https://github.com/fluttercandies/kache"><img src="https://gh-card.dev/repos/fluttercandies/kache.svg" alt="fluttercandies/kache" /></a></td>
 <td align="center"><a href="https://github.com/fluttercandies/vcard_dart"><img src="https://gh-card.dev/repos/fluttercandies/vcard_dart.svg" alt="fluttercandies/vcard_dart" /></a></td>
-</tr>
-<tr>
+</tr><tr>
 <td align="center"><a href="https://github.com/fluttercandies/acpd"><img src="https://gh-card.dev/repos/fluttercandies/acpd.svg" alt="fluttercandies/acpd" /></a></td>
 <td align="center"><a href="https://github.com/fluttercandies/goal"><img src="https://gh-card.dev/repos/fluttercandies/goal.svg" alt="fluttercandies/goal" /></a></td>
-</tr>
-<tr>
+</tr><tr>
 <td align="center"><a href="https://github.com/fluttercandies/lon"><img src="https://gh-card.dev/repos/fluttercandies/lon.svg" alt="fluttercandies/lon" /></a></td>
 <td align="center"><a href="https://github.com/fluttercandies/toto"><img src="https://gh-card.dev/repos/fluttercandies/toto.svg" alt="fluttercandies/toto" /></a></td>
 </tr>
@@ -104,23 +99,23 @@ I'm a core member of the **fluttercandies** collective, where I maintain a growi
 ## 🏆 Highlights
 
 - 🌟 **Creator of [mikan_flutter](https://github.com/iota9star/mikan_flutter)** — a beloved Flutter client for the Mikan Project with **1.4K+ ⭐**, helping anime fans track and automate their season downloads
-- 🍬 **Core maintainer at [fluttercandies](https://github.com/fluttercandies)** — shipping a growing suite of community Flutter packages, from caching (`kache`) to routing (`dash_router`) to layout (`flexbox_layout`)
+- 🍬 **Core maintainer at [fluttercandies](https://github.com/fluttercandies)** — shipping a suite of community packages: caching (`kache`), routing (`dash_router`), layout (`flexbox_layout`), constraints (`f_limit`), and more
 - ⚡ **Co-building [void_signals](https://github.com/void-signals/void_signals)** — exploring fine-grained reactive state for modern UI frameworks
-- 📺 **Anime-tech tinkerer** — author of [sakura-dmhy](https://github.com/iota9star/sakura-dmhy) and [kisssub](https://github.com/iota9star/kisssub), resource-tracking apps for the fan community
-- 🤖 **Early adopter of AI-driven workflows** — pairing with agents to move from idea to production faster without letting quality slip
+- 📺 **Anime-tech tinkerer** — author of [sakura-dmhy](https://github.com/iota9star/sakura-dmhy) and [kisssub](https://github.com/iota9star/kisssub), resource trackers for the fan community
+- 🤖 **Early adopter of AI-driven workflows** — pairing with agents to go from idea to production faster, without letting quality slip
 
 ## 💡 Quote
 
-> *"幻术世界有什么不好，现实太残酷，只会让这空洞越来越大。"*
+> *"譬如眼根，不自见眼；性自平等，无平等者。"*
 >
-> *"What's so bad about a world of illusions? Reality is too cruel — it only lets this void grow larger and larger."*
+> *"Just as the eye cannot see itself — things are equal by nature, yet none stands as the measure of equality."*
 >
-> — 带土 (Obito), *Naruto* 🍥
+> — via [hitokoto](https://v1.hitokoto.cn/) ✨
 
 ## 💭 Philosophy
 
 - 🧱 **Own the whole stack** — understanding every layer is what turns "it works" into "it's right"
-- 🪄 **Small packages, sharp edges** — a library should do one thing so well that you forget it's there
+- 🪄 **Small packages, sharp edges** — a library should do one thing so well you forget it's there
 - 🤝 **Open source is a conversation** — every issue is a user teaching you something; every PR is trust to honor
 - 🤖 **Let AI carry the boilerplate, never the judgment** — automate the typing, keep the thinking human
 - 🚢 **Ship, then refine** — a product in users' hands beats a perfect design in a drawer
