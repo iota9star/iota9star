@@ -2,31 +2,31 @@
 
 ![](https://count.getloli.com/get/@iota9star?theme=rule34)
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=640&lines=Full-Stack+Developer;Rust+%26+Java+Backend;Flutter+Cross-Platform+Craftsman;AI-Augmented+Workflow+Builder;Web3+Explorer;Product+Mindset+%F0%9F%9A%80)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1000&color=06B6D4&center=true&vCenter=true&width=640&lines=Full-Stack+Engineer;Rust+%26+Java+Systems;Flutter+Package+Gardener;AI-Augmented+Builder;Web3+Curious;Details+Are+the+Product+%E2%9C%A8)
 
 Building digital experiences across the stack — from high-performance backends to elegant frontends. 🚀
 
 ## 👨‍💻 About Me
 
-Hi, I'm **iota9star** — a full-stack developer who likes the whole board, not just one square. ♟️
+Hi, I'm **iota9star** — a full-stack engineer who treats software as a craft, not a chore. 🛠️
 
-By day I design microservices in Rust and Java; by night I shape cross-platform UIs with Flutter; and in every spare moment I'm wiring AI agents into the way I work. 🤖 Details are the product to me: the cold-start you don't notice, the pixel that sits exactly where it should, the error message you never have to read twice.
+My comfort zone spans both ends of the stack: Rust and Java services that stay fast under pressure, and Flutter apps that feel at home on every screen. I obsess over the invisible details — the cold-start you don't notice, the error message you never read twice, the pixel that sits exactly where it should — because those details *are* the product. ✨
 
-I'm a core member of the **fluttercandies** collective 🍬, where I maintain a growing family of open-source Dart & Flutter packages — caching, routing, JSON, layout, constraints and more. Off the keyboard I'm probably tracking the new anime season with tools I built for exactly that. 📺
+As a core member of the **fluttercandies** collective 🍬, I grow a garden of open-source Dart & Flutter packages: caching, routing, layout, constraints, JSON and more — small tools with sharp edges. Off the keyboard, I'm probably automating my anime-season workflow with tools I built for exactly that. 📺
 
 ## 🎯 What I Do
 
-- ⚙️ **Backend Engineering** — Axum & Rust for speed, Spring & Java for muscle, orchestrated as microservices
-- 📱 **Cross-Platform Apps** — Flutter-first product work, with React, Vue and Android where they shine
-- 🧩 **Open-Source Packages** — authoring small, sharp Dart/Flutter libraries the community can lean on
-- 🤖 **AI-Augmented Development** — agents, code assistants and quality-first AI workflows in daily engineering
+- ⚙️ **Backend Engineering** — Axum & Rust for raw speed, Spring & Java for muscle, orchestrated as clean microservices
+- 📱 **Cross-Platform Apps** — Flutter-first product work, with React, Vue and Android wherever they shine
+- 🧩 **Open-Source Packages** — authoring 20+ small, sharp Dart/Flutter libraries the community can lean on
+- 🤖 **AI-Augmented Development** — agents and code assistants that raise quality, not just typing speed
 - ⛓️ **Web3 Exploration** — reading and building the chain: BTC, EVM and Internet Computer
 
 ## 🧭 Now
 
-- 🌱 Growing the fluttercandies package garden — one focused library at a time
+- 🌱 Planting new seeds in the fluttercandies garden — one focused library at a time
 - 🛰️ Exploring fine-grained reactivity with [void_signals](https://github.com/void-signals/void_signals)
-- 🤖 Deepening agentic workflows: from "AI helps me type" to "AI helps me think"
+- 🤖 Teaching agents to help me *think*, not just *type*
 
 ## 🛠️ Tech Stack
 
@@ -50,7 +50,7 @@ I'm a core member of the **fluttercandies** collective 🍬, where I maintain a 
 
 ![iota9star's GitHub stats](https://github-readme-stats.vercel.app/api?username=iota9star&show_icons=true&count_private=true&theme=onedark&hide_border=true) ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=iota9star&layout=compact&theme=onedark&hide_border=true)
 
-⭐ **1.8K+ stars** across featured projects · 📦 **20+ published packages** · 🌍 shipping to real users every day
+⭐ **1.8K+ stars** across featured repos · 📦 **20+ published packages** · 🌟 **1.4K★ flagship** ([mikan_flutter](https://github.com/iota9star/mikan_flutter)) · 🚢 shipping to real users every day
 
 ## 🔥 Featured Projects
 
@@ -99,18 +99,18 @@ Sorted by stars — the community's favorites first. ✨
 ## 🏆 Highlights
 
 - 🌟 **Creator of [mikan_flutter](https://github.com/iota9star/mikan_flutter)** — a beloved Flutter client for the Mikan Project with **1.4K+ ⭐**, helping anime fans track and automate their season downloads
-- 🍬 **Core maintainer at [fluttercandies](https://github.com/fluttercandies)** — shipping a suite of community packages: caching (`kache`), routing (`dash_router`), layout (`flexbox_layout`), constraints (`f_limit`), and more
+- 🍬 **Core maintainer at [fluttercandies](https://github.com/fluttercandies)** — shipping a whole suite of community packages: caching (`kache`), routing (`dash_router`), layout (`flexbox_layout`), constraints (`f_limit`), JSON (`json_dart`), and more
 - ⚡ **Co-building [void_signals](https://github.com/void-signals/void_signals)** — exploring fine-grained reactive state for modern UI frameworks
-- 📺 **Anime-tech tinkerer** — author of [sakura-dmhy](https://github.com/iota9star/sakura-dmhy) and [kisssub](https://github.com/iota9star/kisssub), resource trackers for the fan community
-- 🤖 **Early adopter of AI-driven workflows** — pairing with agents to go from idea to production faster, without letting quality slip
+- 📺 **Anime-tech tinkerer** — author of [sakura-dmhy](https://github.com/iota9star/sakura-dmhy) and [kisssub](https://github.com/iota9star/kisssub), resource trackers built for the fan community
+- 🤖 **Early adopter of AI-driven workflows** — pairing with agents from idea to production, without letting quality slip
 
 ## 💡 Quote
 
-> *"譬如眼根，不自见眼；性自平等，无平等者。"*
+> *"人生艰难。这是一条伟大的真理，是最伟大的真理之一。"*
 >
-> *"Just as the eye cannot see itself — things are equal by nature, yet none stands as the measure of equality."*
+> *"Life is difficult. This is a great truth, one of the greatest truths."*
 >
-> — via [hitokoto](https://v1.hitokoto.cn/) ✨
+> — M. Scott Peck, via [hitokoto](https://v1.hitokoto.cn/) ✨
 
 ## 💭 Philosophy
 
