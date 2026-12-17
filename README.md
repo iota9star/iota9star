@@ -1,60 +1,62 @@
-# Hi, I'm iota9star 👋
+# Hi there, I'm iota9star 🌟
 
-![](https://count.getloli.com/get/@iota9star?theme=rule34)
+**Full Stack Developer 🦀 Rust & Java Backend 🚀 Product Mindset**
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1000&color=06B6D4&center=true&vCenter=true&width=640&lines=Full-Stack+Engineer;Rust+%26+Java+Systems;Flutter+Package+Gardener;AI-Augmented+Builder;Web3+Curious;Details+Are+the+Product+%E2%9C%A8)
+Building digital experiences across the stack — from high-performance backends to elegant frontends.
 
-Building digital experiences across the stack — from high-performance backends to elegant frontends. 🚀
+![viewcount](https://count.getloli.com/get/@iota9star?theme=rule34)
 
 ## 👨‍💻 About Me
 
-Hi, I'm **iota9star** — a full-stack engineer who treats software as a craft, not a chore. 🛠️
+Hey! I'm **iota9star** — a full-stack engineer who refuses to pick a side of the stack.
+By day I design resilient backend systems; by night I polish pixels, animate widgets, and chase
+that "this feels right" moment in a UI. 🌙
 
-My comfort zone spans both ends of the stack: Rust and Java services that stay fast under pressure, and Flutter apps that feel at home on every screen. I obsess over the invisible details — the cold-start you don't notice, the error message you never read twice, the pixel that sits exactly where it should — because those details *are* the product. ✨
+I care about the **whole product**: the API contract, the render pipeline, the release notes,
+and the human on the other side of the screen. Code that ships beats code that dazzles. ✨
 
-As a core member of the **fluttercandies** collective 🍬, I grow a garden of open-source Dart & Flutter packages: caching, routing, layout, constraints, JSON and more — small tools with sharp edges. Off the keyboard, I'm probably automating my anime-season workflow with tools I built for exactly that. 📺
+- 🔭 Currently deep in **Rust** services, **Flutter** packages, and **AI-powered** dev workflows
+- 🌱 Exploring the intersection of **Web3** (BTC, EVM, IC) and everyday software
+- 📦 Active contributor to the [fluttercandies](https://github.com/fluttercandies) community — shipping small, sharp Dart & Flutter packages
+- ⚡ Fun fact: I'll refactor a working feature at 2am if the abstraction finally clicks 🧠
 
 ## 🎯 What I Do
 
-- ⚙️ **Backend Engineering** — Axum & Rust for raw speed, Spring & Java for muscle, orchestrated as clean microservices
-- 📱 **Cross-Platform Apps** — Flutter-first product work, with React, Vue and Android wherever they shine
-- 🧩 **Open-Source Packages** — authoring 20+ small, sharp Dart/Flutter libraries the community can lean on
-- 🤖 **AI-Augmented Development** — agents and code assistants that raise quality, not just typing speed
-- ⛓️ **Web3 Exploration** — reading and building the chain: BTC, EVM and Internet Computer
-
-## 🧭 Now
-
-- 🌱 Planting new seeds in the fluttercandies garden — one focused library at a time
-- 🛰️ Exploring fine-grained reactivity with [void_signals](https://github.com/void-signals/void_signals)
-- 🤖 Teaching agents to help me *think*, not just *type*
+- **Backend Engineering** — Axum & Spring microservices, performance-first design 🦀☕
+- **Cross-Platform Apps** — Flutter, Android, React, Vue — one codebase, every screen 📱
+- **Open Source Packages** — reusable Dart/Flutter libraries with real-world users 📦
+- **AI-Augmented Development** — code assistants, agents, and quality gates that actually help 🤖
+- **Web3 Exploration** — BTC, EVM, and Internet Computer experiments ⛓️
 
 ## 🛠️ Tech Stack
 
-**Languages** 🗣️
+![Rust](https://img.shields.io/badge/Rust-DEA584?style=for-the-badge&logo=rust&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Axum](https://img.shields.io/badge/Axum-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Vue](https://img.shields.io/badge/Vue-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 
-**Backend** 🏗️
-
-![Axum](https://img.shields.io/badge/Axum-000000?style=for-the-badge&logo=rust&logoColor=white) ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Microservices](https://img.shields.io/badge/Microservices-0EA5E9?style=for-the-badge&logo=kubernetes&logoColor=white)
-
-**Frontend** 🎨
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black) ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-
-**AI & Web3** 🧠
-
-![AI Agents](https://img.shields.io/badge/AI_Agents-8B5CF6?style=for-the-badge&logo=huggingface&logoColor=white) ![Bitcoin](https://img.shields.io/badge/Bitcoin-F7931A?style=for-the-badge&logo=bitcoin&logoColor=white) ![EVM](https://img.shields.io/badge/EVM-627EEA?style=for-the-badge&logo=ethereum&logoColor=white) ![Internet Computer](https://img.shields.io/badge/Internet_Computer-3B00B9?style=for-the-badge&logo=dfinity&logoColor=white)
+![AI Agents](https://img.shields.io/badge/AI_Agents-412991?style=for-the-badge&logo=googlechrome&logoColor=white)
+![Bitcoin](https://img.shields.io/badge/Bitcoin-F7931A?style=for-the-badge&logo=bitcoin&logoColor=white)
+![Ethereum](https://img.shields.io/badge/EVM-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ## 📊 Quick Stats
 
-![iota9star's GitHub stats](https://github-readme-stats.vercel.app/api?username=iota9star&show_icons=true&count_private=true&theme=onedark&hide_border=true) ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=iota9star&layout=compact&theme=onedark&hide_border=true)
-
-⭐ **1.8K+ stars** across featured repos · 📦 **20+ published packages** · 🌟 **1.4K★ flagship** ([mikan_flutter](https://github.com/iota9star/mikan_flutter)) · 🚢 shipping to real users every day
+- 📦 **24** open-source projects across 3 organizations 🎉
+- ⭐ **1,800+** stars earned across my listed repositories 🏅
+- 🔥 Flagship: [mikan_flutter](https://github.com/iota9star/mikan_flutter) — **1.4k ⭐** and counting 🚀
+- 🤝 Core package contributor at [fluttercandies](https://github.com/fluttercandies) — **20+ published packages** 💝
 
 ## 🔥 Featured Projects
-
-Sorted by stars — the community's favorites first. ✨
 
 <table>
 <tr>
@@ -96,35 +98,37 @@ Sorted by stars — the community's favorites first. ✨
 </tr>
 </table>
 
+## 💡 Quote of the Moment
+
+> 人性一个最特别的弱点就是：在意别人如何看待自己。  
+> *"One of the most special weaknesses of human nature is caring about how others see you."*  
+> — Arthur Schopenhauer 📖
+
 ## 🏆 Highlights
 
-- 🌟 **Creator of [mikan_flutter](https://github.com/iota9star/mikan_flutter)** — a beloved Flutter client for the Mikan Project with **1.4K+ ⭐**, helping anime fans track and automate their season downloads
-- 🍬 **Core maintainer at [fluttercandies](https://github.com/fluttercandies)** — shipping a whole suite of community packages: caching (`kache`), routing (`dash_router`), layout (`flexbox_layout`), constraints (`f_limit`), JSON (`json_dart`), and more
-- ⚡ **Co-building [void_signals](https://github.com/void-signals/void_signals)** — exploring fine-grained reactive state for modern UI frameworks
-- 📺 **Anime-tech tinkerer** — author of [sakura-dmhy](https://github.com/iota9star/sakura-dmhy) and [kisssub](https://github.com/iota9star/kisssub), resource trackers built for the fan community
-- 🤖 **Early adopter of AI-driven workflows** — pairing with agents from idea to production, without letting quality slip
-
-## 💡 Quote
-
-> *"人生艰难。这是一条伟大的真理，是最伟大的真理之一。"*
->
-> *"Life is difficult. This is a great truth, one of the greatest truths."*
->
-> — M. Scott Peck, via [hitokoto](https://v1.hitokoto.cn/) ✨
+- 🥇 **mikan_flutter** — a full-featured Mikan Project client for Flutter; 1.4k ⭐ from the anime & Bangumi community 🎌
+- 🥈 **fjs** — the fluttercandies community's most-starred new utility, already at 100+ ⭐ ⚡
+- 📻 **sakura-dmhy** & **kisssub** — resource-station clients that make discovery effortless 🔍
+- 🧩 **20+ Dart/Flutter packages** published under fluttercandies — caching, routing, layout, JSON, env tooling, and more 🧰
+- 🌐 **void_signals** — explorations in signal processing & reactive systems 📡
 
 ## 💭 Philosophy
 
-- 🧱 **Own the whole stack** — understanding every layer is what turns "it works" into "it's right"
-- 🪄 **Small packages, sharp edges** — a library should do one thing so well you forget it's there
-- 🤝 **Open source is a conversation** — every issue is a user teaching you something; every PR is trust to honor
-- 🤖 **Let AI carry the boilerplate, never the judgment** — automate the typing, keep the thinking human
-- 🚢 **Ship, then refine** — a product in users' hands beats a perfect design in a drawer
+- **Product over project** — every repo should solve a real problem for a real person 🎯
+- **Small & sharp** — a focused package with clean edges beats a sprawling framework 🗡️
+- **AI as a colleague, not a crutch** — agents accelerate the work; humans own the quality 🤝
+- **Read the source, then improve it** — open source is a conversation, not a billboard 💬
+- **Performance is a feature** — fast software respects people's time ⏱️
 
-## 📧 Connect
+## 📫 Connect With Me
 
-- ✉️ **Email**: [iota9star@gmail.com](mailto:iota9star@gmail.com)
-- 🐦 **X (Twitter)**: [@iota9star](https://x.com/iota9star)
-- ✍️ **Blog (Juejin)**: [掘金专栏](https://juejin.cn/user/1591748568562829)
-- 🐙 **GitHub**: [@iota9star](https://github.com/iota9star)
+- 📧 Email: [iota9star@gmail.com](mailto:iota9star@gmail.com)
+- 🐦 X: [@iota9star](https://x.com/iota9star)
+- ✍️ Juejin Blog: [iota9star](https://juejin.cn/user/1591748568562829)
+- 💼 GitHub: [@iota9star](https://github.com/iota9star)
+
+![Profile Views](https://count.getloli.com/get/@iota9star?theme=rule34)
+
+⭐️ From [iota9star](https://github.com/iota9star) — thanks for stopping by! 🚀
 
 ![](profile-3d-contrib/profile-season-animate.svg)
