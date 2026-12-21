@@ -1,6 +1,6 @@
 # 👋 Hi, I'm iota9star
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Rust+%26+Java+Backend;Product+Mindset+%F0%9F%9A%80;Building+across+the+entire+stack)
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Rust+%26+Java+Backend;Product+Mindset+%F0%9F%9A%80;Small%2C+sharp+tools+that+do+one+thing+well)
 
 ![Visitor Count](https://count.getloli.com/get/@iota9star?theme=rule34)
 
@@ -10,7 +10,7 @@
 
 ## 🧭 What I Do
 
-- ⚡ **Backend Engineering** — High-performance services in Rust (Axum) and Java (Spring), microservices that scale without drama
+- ⚡ **Backend Engineering** — High-performance services in Rust (Axum) and Java (Spring); microservices that scale without drama
 - 📱 **Cross-Platform Frontends** — Flutter, React, Vue and Android apps with pixel-level polish
 - 🤖 **AI-Powered Workflows** — Code assistants, autonomous agents, and quality-focused AI development pipelines
 - ⛓️ **Web3 Exploration** — BTC, EVM and Internet Computer protocols
@@ -76,16 +76,17 @@
 </tr>
 </table>
 
-⭐ **1,800+ stars** across the ecosystem — from the beloved [mikan_flutter](https://github.com/iota9star/mikan_flutter) 🍊 to a whole toolbox of Dart & Flutter packages.
+⭐ **1,840+ stars** across the ecosystem — led by the beloved [mikan_flutter](https://github.com/iota9star/mikan_flutter) 🍊 and backed by a whole toolbox of Dart & Flutter packages.
 
 ## 💡 Quote of the Moment
 
-> 大家别太把考试当回事，因为还有很多机会可以把人生搞砸。  
-> *"Don't take exams too seriously — life still has plenty of other chances to get messed up."* 😄
+> 力量之上……乃必胜之信念。  
+> *"Above power… lies the unwavering conviction of victory."* — Hokma, 废墟图书馆 ⚔️
 
 ## 🏆 Highlights
 
 - 🥇 **[mikan_flutter](https://github.com/iota9star/mikan_flutter)** — 1.4k ⭐ Bangumi tracker client, a community favorite in the Flutter scene
+- 🚀 **[fjs](https://github.com/fluttercandies/fjs)** — 115 ⭐ a rising Flutter/Dart package already leading the candies toolbox
 - 📦 **20+ open-source packages** published under [fluttercandies](https://github.com/fluttercandies) — caching, routing, JSON, image and layout tooling
 - 🦀 **Rust in production** — building type-safe, blazing-fast backend services with Axum
 - 🤝 **Community contributor** — maintaining and reviewing PRs for the Flutter candies ecosystem
