@@ -1,20 +1,29 @@
 # 👋 Hi, I'm iota9star
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Rust+%26+Java+Backend;Product+Mindset+%F0%9F%9A%80;Small%2C+sharp+tools+that+do+one+thing+well)
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Rust+%26+Java+Backend;Flutter+%26+Dart+Package+Author;Small+tools%2C+shipped+with+care;Seize+the+day%2C+ship+today+%E2%9A%A1)
 
 ![Visitor Count](https://count.getloli.com/get/@iota9star?theme=rule34)
 
-🚀 Building digital experiences across the stack — from high-performance backends to elegant frontends.  
+🚀 Building digital experiences across the stack — high-performance backends on one side, pixel-polished frontends on the other.  
 ☕ I care about the craft: clean architecture, fast runtimes, and interfaces people actually enjoy using.  
-🌏 Open-source contributor with the [fluttercandies](https://github.com/fluttercandies) community, shipping Flutter & Dart packages used by developers worldwide.
+🌏 Long-time contributor to the [fluttercandies](https://github.com/fluttercandies) community — shipping Flutter & Dart packages that developers rely on every day.  
+🕐 Motto: *ten thousand years is too long — seize the day, ship today.*
+
+## 👨‍💻 About Me
+
+I'm a full stack developer who refuses to pick a side of the stack. By day I design **Rust (Axum)** and **Java (Spring)** services that stay fast under pressure; by night I build **Flutter**, **React** and **Vue** interfaces where every pixel has to earn its place. 🎯
+
+What really pulls me in is the space between — protocols, codecs, FFI boundaries, the little invisible machinery that makes big things feel effortless. That's why most of my open-source work is **small, sharp packages**: a JSON parser, a rate limiter, a cache, a router — each doing exactly one thing well. ✨
+
+When I'm not compiling something, I'm probably exploring **Web3** (BTC, EVM, Internet Computer) or wiring **AI agents** into my development workflow so the boring parts ship themselves. 🤖
 
 ## 🧭 What I Do
 
 - ⚡ **Backend Engineering** — High-performance services in Rust (Axum) and Java (Spring); microservices that scale without drama
 - 📱 **Cross-Platform Frontends** — Flutter, React, Vue and Android apps with pixel-level polish
-- 🤖 **AI-Powered Workflows** — Code assistants, autonomous agents, and quality-focused AI development pipelines
-- ⛓️ **Web3 Exploration** — BTC, EVM and Internet Computer protocols
-- 📦 **Open Source Maintainership** — 20+ published packages in the Flutter ecosystem
+- 📦 **Open Source Maintainership** — 20+ Flutter/Dart packages in the candies toolbox, from caching to routing to layout
+- 🤖 **AI-Powered Workflows** — Code assistants, autonomous agents, and quality-first AI development pipelines
+- ⛓️ **Web3 Exploration** — BTC, EVM and Internet Computer protocols, one experiment at a time
 
 ## 🛠️ Tech Stack
 
@@ -28,13 +37,20 @@
 - **AI** 🧠: AI-powered development workflows · Code assistants · Agents
 - **Web3** ⛓️: BTC · EVM · IC
 
-## 📊 GitHub Stats
+## 📊 Quick Stats
+
+- 🧰 **100+ public repositories** on GitHub
+- ⭐ **1,842+ stars** across the featured projects below
+- 📦 **20+ Flutter/Dart packages** maintained in the [fluttercandies](https://github.com/fluttercandies) ecosystem
+- 🥇 **1.4k ⭐** on [mikan_flutter](https://github.com/iota9star/mikan_flutter), my most-loved project
 
 ![iota9star's GitHub stats](https://github-readme-stats.vercel.app/api?username=iota9star&show_icons=true&hide_border=true&theme=tokyonight&count_private=true) ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=iota9star&layout=compact&hide_border=true&theme=tokyonight)
 
 ![Contribution Grid](profile-3d-contrib/profile-season-animate.svg)
 
 ## 🔥 Featured Projects
+
+Sorted by stars — the community favorites lead the way. ⭐
 
 <table>
 <tr>
@@ -60,9 +76,9 @@
 <td align="center"><a href="https://github.com/fluttercandies/resx"><img src="https://gh-card.dev/repos/fluttercandies/resx.svg" alt="fluttercandies/resx" /></a></td>
 </tr><tr>
 <td align="center"><a href="https://github.com/fluttercandies/dash_router"><img src="https://gh-card.dev/repos/fluttercandies/dash_router.svg" alt="fluttercandies/dash_router" /></a></td>
-<td align="center"><a href="https://github.com/fluttercandies/meld"><img src="https://gh-card.dev/repos/fluttercandies/meld.svg" alt="fluttercandies/meld" /></a></td>
-</tr><tr>
 <td align="center"><a href="https://github.com/fluttercandies/seeko"><img src="https://gh-card.dev/repos/fluttercandies/seeko.svg" alt="fluttercandies/seeko" /></a></td>
+</tr><tr>
+<td align="center"><a href="https://github.com/fluttercandies/meld"><img src="https://gh-card.dev/repos/fluttercandies/meld.svg" alt="fluttercandies/meld" /></a></td>
 <td align="center"><a href="https://github.com/fluttercandies/pixa"><img src="https://gh-card.dev/repos/fluttercandies/pixa.svg" alt="fluttercandies/pixa" /></a></td>
 </tr><tr>
 <td align="center"><a href="https://github.com/fluttercandies/kache"><img src="https://gh-card.dev/repos/fluttercandies/kache.svg" alt="fluttercandies/kache" /></a></td>
@@ -76,20 +92,21 @@
 </tr>
 </table>
 
-⭐ **1,840+ stars** across the ecosystem — led by the beloved [mikan_flutter](https://github.com/iota9star/mikan_flutter) 🍊 and backed by a whole toolbox of Dart & Flutter packages.
+⭐ **1,842+ stars** across this toolbox — led by the beloved [mikan_flutter](https://github.com/iota9star/mikan_flutter) 🍊 and backed by a whole shelf of Dart & Flutter essentials.
 
 ## 💡 Quote of the Moment
 
-> 力量之上……乃必胜之信念。  
-> *"Above power… lies the unwavering conviction of victory."* — Hokma, 废墟图书馆 ⚔️
+> 多少事，从来急，天地转，光阴迫，一万年太久，只争朝夕。  
+> *"So much waits in urgency — heaven and earth keep turning, the years press on. Ten thousand years is far too long; seize the day, seize the hour."* — 毛泽东 🕐
 
 ## 🏆 Highlights
 
 - 🥇 **[mikan_flutter](https://github.com/iota9star/mikan_flutter)** — 1.4k ⭐ Bangumi tracker client, a community favorite in the Flutter scene
 - 🚀 **[fjs](https://github.com/fluttercandies/fjs)** — 115 ⭐ a rising Flutter/Dart package already leading the candies toolbox
+- 🎮 **[dpad](https://github.com/fluttercandies/dpad)** — 60 ⭐ D-pad / gamepad-style focus traversal for TV and controller UIs
 - 📦 **20+ open-source packages** published under [fluttercandies](https://github.com/fluttercandies) — caching, routing, JSON, image and layout tooling
-- 🦀 **Rust in production** — building type-safe, blazing-fast backend services with Axum
-- 🤝 **Community contributor** — maintaining and reviewing PRs for the Flutter candies ecosystem
+- 🦀 **Rust in production** — type-safe, blazing-fast backend services with Axum
+- 🤝 **Community contributor** — maintaining and reviewing PRs across the Flutter candies ecosystem
 
 ## 💭 Philosophy
 
