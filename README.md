@@ -13,15 +13,18 @@
 
 I'm a full stack developer who refuses to pick a side of the stack. By day I design **Rust (Axum)** and **Java (Spring)** services that stay fast under pressure; by night I build **Flutter**, **React** and **Vue** interfaces where every pixel has to earn its place. 🎯
 
-What really pulls me in is the space between — protocols, codecs, FFI boundaries, the little invisible machinery that makes big things feel effortless. That's why most of my open-source work is **small, sharp packages**: a JSON parser, a rate limiter, a cache, a router — each doing exactly one thing well. ✨
+What really pulls me in is the space between — protocols, codecs, FFI boundaries, the little invisible machinery that makes big things feel effortless. That's why most of my open-source work is **small, sharp packages**: a JavaScript runtime, a rate limiter, a cache, a router — each doing exactly one thing well. ✨
 
-When I'm not compiling something, I'm probably exploring **Web3** (BTC, EVM, Internet Computer) or wiring **AI agents** into my development workflow so the boring parts ship themselves. 🤖
+Lately I've been bridging two worlds: running **QuickJS inside Flutter with Rust** ([fjs](https://github.com/fluttercandies/fjs)) and building **AI-first tooling** — goal ledgers for agents, TOTP CLIs, and data formats that models don't have to guess at. 🤖
+
+When I'm not compiling something, I'm probably exploring **Web3** (BTC, EVM, Internet Computer) or chasing the anime season with tracker apps I built myself. 🌸
 
 ## 🧭 What I Do
 
 - ⚡ **Backend Engineering** — High-performance services in Rust (Axum) and Java (Spring); microservices that scale without drama
 - 📱 **Cross-Platform Frontends** — Flutter, React, Vue and Android apps with pixel-level polish
 - 📦 **Open Source Maintainership** — 20+ Flutter/Dart packages in the candies toolbox, from caching to routing to layout
+- 🦀 **Rust × Flutter Crossovers** — FFI boundaries, embedded JS runtimes, signals reactivity — the best of both ecosystems
 - 🤖 **AI-Powered Workflows** — Code assistants, autonomous agents, and quality-first AI development pipelines
 - ⛓️ **Web3 Exploration** — BTC, EVM and Internet Computer protocols, one experiment at a time
 
@@ -39,9 +42,10 @@ When I'm not compiling something, I'm probably exploring **Web3** (BTC, EVM, Int
 
 ## 📊 Quick Stats
 
-- 🧰 **100+ public repositories** on GitHub
-- ⭐ **1,842+ stars** across the featured projects below
+- 🧰 **102 public repositories** on GitHub
+- ⭐ **1,843+ stars** across the featured projects below
 - 📦 **20+ Flutter/Dart packages** maintained in the [fluttercandies](https://github.com/fluttercandies) ecosystem
+- 👥 **282 followers** and a decade of shipping — on GitHub since 2016
 - 🥇 **1.4k ⭐** on [mikan_flutter](https://github.com/iota9star/mikan_flutter), my most-loved project
 
 ![iota9star's GitHub stats](https://github-readme-stats.vercel.app/api?username=iota9star&show_icons=true&hide_border=true&theme=tokyonight&count_private=true) ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=iota9star&layout=compact&hide_border=true&theme=tokyonight)
@@ -54,59 +58,60 @@ Sorted by stars — the community favorites lead the way. ⭐
 
 <table>
 <tr>
-<td align="center"><a href="https://github.com/iota9star/mikan_flutter"><img src="https://gh-card.dev/repos/iota9star/mikan_flutter.svg" alt="iota9star/mikan_flutter" /></a></td>
-<td align="center"><a href="https://github.com/fluttercandies/fjs"><img src="https://gh-card.dev/repos/fluttercandies/fjs.svg" alt="fluttercandies/fjs" /></a></td>
+<td align="center"><a href="https://github.com/iota9star/mikan_flutter"><img src="cards/iota9star_mikan_flutter.svg" alt="iota9star/mikan_flutter" /></a></td>
+<td align="center"><a href="https://github.com/fluttercandies/fjs"><img src="cards/fluttercandies_fjs.svg" alt="fluttercandies/fjs" /></a></td>
 </tr><tr>
-<td align="center"><a href="https://github.com/fluttercandies/dpad"><img src="https://gh-card.dev/repos/fluttercandies/dpad.svg" alt="fluttercandies/dpad" /></a></td>
-<td align="center"><a href="https://github.com/iota9star/sakura-dmhy"><img src="https://gh-card.dev/repos/iota9star/sakura-dmhy.svg" alt="iota9star/sakura-dmhy" /></a></td>
+<td align="center"><a href="https://github.com/fluttercandies/dpad"><img src="cards/fluttercandies_dpad.svg" alt="fluttercandies/dpad" /></a></td>
+<td align="center"><a href="https://github.com/iota9star/sakura-dmhy"><img src="cards/iota9star_sakura-dmhy.svg" alt="iota9star/sakura-dmhy" /></a></td>
 </tr><tr>
-<td align="center"><a href="https://github.com/iota9star/kisssub"><img src="https://gh-card.dev/repos/iota9star/kisssub.svg" alt="iota9star/kisssub" /></a></td>
-<td align="center"><a href="https://github.com/fluttercandies/json_dart"><img src="https://gh-card.dev/repos/fluttercandies/json_dart.svg" alt="fluttercandies/json_dart" /></a></td>
+<td align="center"><a href="https://github.com/iota9star/kisssub"><img src="cards/iota9star_kisssub.svg" alt="iota9star/kisssub" /></a></td>
+<td align="center"><a href="https://github.com/fluttercandies/json_dart"><img src="cards/fluttercandies_json_dart.svg" alt="fluttercandies/json_dart" /></a></td>
 </tr><tr>
-<td align="center"><a href="https://github.com/void-signals/void_signals"><img src="https://gh-card.dev/repos/void-signals/void_signals.svg" alt="void-signals/void_signals" /></a></td>
-<td align="center"><a href="https://github.com/fluttercandies/hora"><img src="https://gh-card.dev/repos/fluttercandies/hora.svg" alt="fluttercandies/hora" /></a></td>
+<td align="center"><a href="https://github.com/void-signals/void_signals"><img src="cards/void-signals_void_signals.svg" alt="void-signals/void_signals" /></a></td>
+<td align="center"><a href="https://github.com/fluttercandies/hora"><img src="cards/fluttercandies_hora.svg" alt="fluttercandies/hora" /></a></td>
 </tr><tr>
-<td align="center"><a href="https://github.com/fluttercandies/f_limit"><img src="https://gh-card.dev/repos/fluttercandies/f_limit.svg" alt="fluttercandies/f_limit" /></a></td>
-<td align="center"><a href="https://github.com/fluttercandies/flexbox_layout"><img src="https://gh-card.dev/repos/fluttercandies/flexbox_layout.svg" alt="fluttercandies/flexbox_layout" /></a></td>
+<td align="center"><a href="https://github.com/fluttercandies/f_limit"><img src="cards/fluttercandies_f_limit.svg" alt="fluttercandies/f_limit" /></a></td>
+<td align="center"><a href="https://github.com/fluttercandies/flexbox_layout"><img src="cards/fluttercandies_flexbox_layout.svg" alt="fluttercandies/flexbox_layout" /></a></td>
 </tr><tr>
-<td align="center"><a href="https://github.com/fluttercandies/env2dart"><img src="https://gh-card.dev/repos/fluttercandies/env2dart.svg" alt="fluttercandies/env2dart" /></a></td>
-<td align="center"><a href="https://github.com/fluttercandies/svgo"><img src="https://gh-card.dev/repos/fluttercandies/svgo.svg" alt="fluttercandies/svgo" /></a></td>
+<td align="center"><a href="https://github.com/fluttercandies/env2dart"><img src="cards/fluttercandies_env2dart.svg" alt="fluttercandies/env2dart" /></a></td>
+<td align="center"><a href="https://github.com/fluttercandies/svgo"><img src="cards/fluttercandies_svgo.svg" alt="fluttercandies/svgo" /></a></td>
 </tr><tr>
-<td align="center"><a href="https://github.com/fluttercandies/dotrix"><img src="https://gh-card.dev/repos/fluttercandies/dotrix.svg" alt="fluttercandies/dotrix" /></a></td>
-<td align="center"><a href="https://github.com/fluttercandies/resx"><img src="https://gh-card.dev/repos/fluttercandies/resx.svg" alt="fluttercandies/resx" /></a></td>
+<td align="center"><a href="https://github.com/fluttercandies/dotrix"><img src="cards/fluttercandies_dotrix.svg" alt="fluttercandies/dotrix" /></a></td>
+<td align="center"><a href="https://github.com/fluttercandies/resx"><img src="cards/fluttercandies_resx.svg" alt="fluttercandies/resx" /></a></td>
 </tr><tr>
-<td align="center"><a href="https://github.com/fluttercandies/dash_router"><img src="https://gh-card.dev/repos/fluttercandies/dash_router.svg" alt="fluttercandies/dash_router" /></a></td>
-<td align="center"><a href="https://github.com/fluttercandies/seeko"><img src="https://gh-card.dev/repos/fluttercandies/seeko.svg" alt="fluttercandies/seeko" /></a></td>
+<td align="center"><a href="https://github.com/fluttercandies/dash_router"><img src="cards/fluttercandies_dash_router.svg" alt="fluttercandies/dash_router" /></a></td>
+<td align="center"><a href="https://github.com/fluttercandies/seeko"><img src="cards/fluttercandies_seeko.svg" alt="fluttercandies/seeko" /></a></td>
 </tr><tr>
-<td align="center"><a href="https://github.com/fluttercandies/meld"><img src="https://gh-card.dev/repos/fluttercandies/meld.svg" alt="fluttercandies/meld" /></a></td>
-<td align="center"><a href="https://github.com/fluttercandies/pixa"><img src="https://gh-card.dev/repos/fluttercandies/pixa.svg" alt="fluttercandies/pixa" /></a></td>
+<td align="center"><a href="https://github.com/fluttercandies/meld"><img src="cards/fluttercandies_meld.svg" alt="fluttercandies/meld" /></a></td>
+<td align="center"><a href="https://github.com/fluttercandies/pixa"><img src="cards/fluttercandies_pixa.svg" alt="fluttercandies/pixa" /></a></td>
 </tr><tr>
-<td align="center"><a href="https://github.com/fluttercandies/kache"><img src="https://gh-card.dev/repos/fluttercandies/kache.svg" alt="fluttercandies/kache" /></a></td>
-<td align="center"><a href="https://github.com/fluttercandies/vcard_dart"><img src="https://gh-card.dev/repos/fluttercandies/vcard_dart.svg" alt="fluttercandies/vcard_dart" /></a></td>
+<td align="center"><a href="https://github.com/fluttercandies/kache"><img src="cards/fluttercandies_kache.svg" alt="fluttercandies/kache" /></a></td>
+<td align="center"><a href="https://github.com/fluttercandies/vcard_dart"><img src="cards/fluttercandies_vcard_dart.svg" alt="fluttercandies/vcard_dart" /></a></td>
 </tr><tr>
-<td align="center"><a href="https://github.com/fluttercandies/acpd"><img src="https://gh-card.dev/repos/fluttercandies/acpd.svg" alt="fluttercandies/acpd" /></a></td>
-<td align="center"><a href="https://github.com/fluttercandies/goal"><img src="https://gh-card.dev/repos/fluttercandies/goal.svg" alt="fluttercandies/goal" /></a></td>
+<td align="center"><a href="https://github.com/fluttercandies/acpd"><img src="cards/fluttercandies_acpd.svg" alt="fluttercandies/acpd" /></a></td>
+<td align="center"><a href="https://github.com/fluttercandies/goal"><img src="cards/fluttercandies_goal.svg" alt="fluttercandies/goal" /></a></td>
 </tr><tr>
-<td align="center"><a href="https://github.com/fluttercandies/lon"><img src="https://gh-card.dev/repos/fluttercandies/lon.svg" alt="fluttercandies/lon" /></a></td>
-<td align="center"><a href="https://github.com/fluttercandies/toto"><img src="https://gh-card.dev/repos/fluttercandies/toto.svg" alt="fluttercandies/toto" /></a></td>
+<td align="center"><a href="https://github.com/fluttercandies/lon"><img src="cards/fluttercandies_lon.svg" alt="fluttercandies/lon" /></a></td>
+<td align="center"><a href="https://github.com/fluttercandies/toto"><img src="cards/fluttercandies_toto.svg" alt="fluttercandies/toto" /></a></td>
 </tr>
 </table>
 
-⭐ **1,842+ stars** across this toolbox — led by the beloved [mikan_flutter](https://github.com/iota9star/mikan_flutter) 🍊 and backed by a whole shelf of Dart & Flutter essentials.
+⭐ **1,843+ stars** across this toolbox — led by the beloved [mikan_flutter](https://github.com/iota9star/mikan_flutter) 🍊 and backed by a whole shelf of Dart & Flutter essentials.
 
 ## 💡 Quote of the Moment
 
-> 多少事，从来急，天地转，光阴迫，一万年太久，只争朝夕。  
-> *"So much waits in urgency — heaven and earth keep turning, the years press on. Ten thousand years is far too long; seize the day, seize the hour."* — 毛泽东 🕐
+> 物质决定意识，意识反作用于物质  
+> *"Matter determines consciousness — and consciousness, in turn, acts back upon matter."* — from materialist philosophy ⚛️
 
 ## 🏆 Highlights
 
-- 🥇 **[mikan_flutter](https://github.com/iota9star/mikan_flutter)** — 1.4k ⭐ Bangumi tracker client, a community favorite in the Flutter scene
-- 🚀 **[fjs](https://github.com/fluttercandies/fjs)** — 115 ⭐ a rising Flutter/Dart package already leading the candies toolbox
-- 🎮 **[dpad](https://github.com/fluttercandies/dpad)** — 60 ⭐ D-pad / gamepad-style focus traversal for TV and controller UIs
-- 📦 **20+ open-source packages** published under [fluttercandies](https://github.com/fluttercandies) — caching, routing, JSON, image and layout tooling
-- 🦀 **Rust in production** — type-safe, blazing-fast backend services with Axum
-- 🤝 **Community contributor** — maintaining and reviewing PRs across the Flutter candies ecosystem
+- 🥇 **[mikan_flutter](https://github.com/iota9star/mikan_flutter)** — 1,403 ⭐ Mikan Project (Bangumi) tracker client, a community favorite in the Flutter scene
+- 🦀 **[fjs](https://github.com/fluttercandies/fjs)** — 115 ⭐ a high-performance JavaScript runtime for Flutter, built with Rust and powered by QuickJS
+- 📺 **[dpad](https://github.com/fluttercandies/dpad)** — 60 ⭐ D-pad navigation for Flutter TV, as simple as native Android development
+- 🌸 **[sakura-dmhy](https://github.com/iota9star/sakura-dmhy)** — 37 ⭐ & 🍡 **[kisssub](https://github.com/iota9star/kisssub)** — 34 ⭐ lightweight anime-resource clients for the DMHY & 爱恋BT communities
+- 📡 **[void_signals](https://github.com/void-signals/void_signals)** — 24 ⭐ high-performance signal reactivity for Dart & Flutter, based on alien-signals
+- 📦 **20+ open-source packages** under [fluttercandies](https://github.com/fluttercandies) — caching, routing, JSON, images, layout, date-time and error-handling tooling
+- 🤖 **AI-first experiments** — [goal](https://github.com/fluttercandies/goal), [toto](https://github.com/fluttercandies/toto) and [lon](https://github.com/fluttercandies/lon): tiny, type-safe CLIs designed for agents and humans alike
 
 ## 💭 Philosophy
 
