@@ -1,60 +1,55 @@
 # 👋 Hi, I'm iota9star
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Rust+%26+Java+Backend;Flutter+%26+Dart+Package+Author;Small+tools%2C+shipped+with+care;Seize+the+day%2C+ship+today+%E2%9A%A1)
+**Full Stack Developer · Rust & Java Backend · Product Mindset** 🚀
 
-![Visitor Count](https://count.getloli.com/get/@iota9star?theme=rule34)
+Building digital experiences across the stack — from high-performance backends to elegant frontends.
 
-🚀 Building digital experiences across the stack — high-performance backends on one side, pixel-polished frontends on the other.  
-☕ I care about the craft: clean architecture, fast runtimes, and interfaces people actually enjoy using.  
-🌏 Long-time contributor to the [fluttercandies](https://github.com/fluttercandies) community — shipping Flutter & Dart packages that developers rely on every day.  
-🕐 Motto: *ten thousand years is too long — seize the day, ship today.*
+![viewcount](https://count.getloli.com/get/@iota9star?theme=rule34)
 
 ## 👨‍💻 About Me
 
-I'm a full stack developer who refuses to pick a side of the stack. By day I design **Rust (Axum)** and **Java (Spring)** services that stay fast under pressure; by night I build **Flutter**, **React** and **Vue** interfaces where every pixel has to earn its place. 🎯
+- 🔭 Building [mikan_flutter](https://github.com/iota9star/mikan_flutter), a popular Flutter client for the Mikan Project 🌸
+- 📦 Author of 20+ open-source packages under [fluttercandies](https://github.com/fluttercandies), one of the most active Flutter community orgs
+- 🦀 Rustacean at heart — I reach for Rust when performance and correctness matter most
+- ☕ Battle-tested with Java & Spring microservices in production
+- 🤖 AI-first developer: I build tools *for* AI agents (goal, toto, lon) and work *with* AI agents daily
+- 🎮 When I'm not shipping, I'm probably tracking the next seasonal anime RSS feed
 
-What really pulls me in is the space between — protocols, codecs, FFI boundaries, the little invisible machinery that makes big things feel effortless. That's why most of my open-source work is **small, sharp packages**: a JavaScript runtime, a rate limiter, a cache, a router — each doing exactly one thing well. ✨
+## 🎯 What I Do
 
-Lately I've been bridging two worlds: running **QuickJS inside Flutter with Rust** ([fjs](https://github.com/fluttercandies/fjs)) and building **AI-first tooling** — goal ledgers for agents, TOTP CLIs, and data formats that models don't have to guess at. 🤖
-
-When I'm not compiling something, I'm probably exploring **Web3** (BTC, EVM, Internet Computer) or chasing the anime season with tracker apps I built myself. 🌸
-
-## 🧭 What I Do
-
-- ⚡ **Backend Engineering** — High-performance services in Rust (Axum) and Java (Spring); microservices that scale without drama
-- 📱 **Cross-Platform Frontends** — Flutter, React, Vue and Android apps with pixel-level polish
-- 📦 **Open Source Maintainership** — 20+ Flutter/Dart packages in the candies toolbox, from caching to routing to layout
-- 🦀 **Rust × Flutter Crossovers** — FFI boundaries, embedded JS runtimes, signals reactivity — the best of both ecosystems
-- 🤖 **AI-Powered Workflows** — Code assistants, autonomous agents, and quality-first AI development pipelines
-- ⛓️ **Web3 Exploration** — BTC, EVM and Internet Computer protocols, one experiment at a time
+- ⚡ **High-performance runtimes** — fjs embeds a QuickJS-powered JavaScript engine into Flutter via Rust
+- 🧩 **Flutter ecosystem packages** — routing, caching, layouts, date-time, error handling, SVG optimization, and more
+- 🔄 **Reactive state** — void_signals brings alien-signals-grade reactivity to Dart & Flutter
+- 🤖 **AI-native tooling** — deterministic CLIs and data formats designed for agent workflows
+- ⛓️ **Web3 exploration** — BTC, EVM, and Internet Computer experiments
+- 📱 **Product-driven apps** — real clients solving real user needs, not demos
 
 ## 🛠️ Tech Stack
 
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white) ![Java](https://img.shields.io/badge/Java-007396?style=flat&logo=openjdk&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
+**Languages** 🦀☕🎯
+Rust · Java · Kotlin · TypeScript · Dart
 
-![Axum](https://img.shields.io/badge/Axum-000000?style=flat&logo=rust&logoColor=white) ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat&logo=spring&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat&logo=vuedotjs&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=black)
+**Backend** 🔌
+Axum · Spring · Microservices · Node.js
 
-- **Languages** 🗣️: Rust · Java · Kotlin · TypeScript · Dart
-- **Backend** ⚙️: Axum · Spring · Microservices · Node.js
-- **Frontend** 🎨: React · Vue · Flutter · Android
-- **AI** 🧠: AI-powered development workflows · Code assistants · Agents
-- **Web3** ⛓️: BTC · EVM · IC
+**Frontend** 🎨
+React · Vue · Flutter · Android
+
+**AI** 🤖
+AI-powered workflows · Code assistants · Quality-focused · Agents
+
+**Web3** ⛓️
+BTC · EVM · IC
 
 ## 📊 Quick Stats
 
-- 🧰 **102 public repositories** on GitHub
-- ⭐ **1,844+ stars** across the featured projects below
-- 📦 **20+ Flutter/Dart packages** maintained in the [fluttercandies](https://github.com/fluttercandies) ecosystem
-- 👥 **282 followers** and a decade of shipping — on GitHub since 2016
-- 🥇 **1.4k ⭐** on [mikan_flutter](https://github.com/iota9star/mikan_flutter), my most-loved project
+![Stars](https://img.shields.io/badge/stars-1.8K%2B-yellow?style=flat-square&logo=github) ![Featured repos](https://img.shields.io/badge/featured_repos-24-blue?style=flat-square&logo=github) ![Flutter packages](https://img.shields.io/badge/flutter_packages-20%2B-02569B?style=flat-square&logo=flutter) ![Top project](https://img.shields.io/badge/top_project-1.4K_stars-155DFC?style=flat-square&logo=flutter)
 
-![iota9star's GitHub stats](https://github-readme-stats.vercel.app/api?username=iota9star&show_icons=true&hide_border=true&theme=tokyonight&count_private=true) ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=iota9star&layout=compact&hide_border=true&theme=tokyonight)
-
-![Contribution Grid](profile-3d-contrib/profile-season-animate.svg)
+![3D contributions](profile-3d-contrib/profile-season-animate.svg)
 
 ## 🔥 Featured Projects
 
-Sorted by stars — the community favorites lead the way. ⭐
+*Sorted by ⭐ — click any card to explore* 👇
 
 <table>
 <tr>
@@ -80,9 +75,9 @@ Sorted by stars — the community favorites lead the way. ⭐
 <td align="center"><a href="https://github.com/fluttercandies/resx"><img src="https://gh-card.dev/repos/fluttercandies/resx.svg" alt="fluttercandies/resx" /></a></td>
 </tr><tr>
 <td align="center"><a href="https://github.com/fluttercandies/dash_router"><img src="https://gh-card.dev/repos/fluttercandies/dash_router.svg" alt="fluttercandies/dash_router" /></a></td>
-<td align="center"><a href="https://github.com/fluttercandies/seeko"><img src="https://gh-card.dev/repos/fluttercandies/seeko.svg" alt="fluttercandies/seeko" /></a></td>
-</tr><tr>
 <td align="center"><a href="https://github.com/fluttercandies/meld"><img src="https://gh-card.dev/repos/fluttercandies/meld.svg" alt="fluttercandies/meld" /></a></td>
+</tr><tr>
+<td align="center"><a href="https://github.com/fluttercandies/seeko"><img src="https://gh-card.dev/repos/fluttercandies/seeko.svg" alt="fluttercandies/seeko" /></a></td>
 <td align="center"><a href="https://github.com/fluttercandies/pixa"><img src="https://gh-card.dev/repos/fluttercandies/pixa.svg" alt="fluttercandies/pixa" /></a></td>
 </tr><tr>
 <td align="center"><a href="https://github.com/fluttercandies/kache"><img src="https://gh-card.dev/repos/fluttercandies/kache.svg" alt="fluttercandies/kache" /></a></td>
@@ -96,32 +91,31 @@ Sorted by stars — the community favorites lead the way. ⭐
 </tr>
 </table>
 
-⭐ **1,844+ stars** across this toolbox — led by the beloved [mikan_flutter](https://github.com/iota9star/mikan_flutter) 🍊 and backed by a whole shelf of Dart & Flutter essentials.
+## 💡 Quote
 
-## 💡 Quote of the Moment
-
-> 忘记了过去，就意味着背叛！  
-> *"To forget the past is to betray it!"* — Vladimir Ilyich Lenin ⚡
+> 人的一切痛苦，本质上都是对自己无能的愤怒。  
+> *"All of man's suffering is, in essence, anger at his own powerlessness."*  
+> — Wang Xiaobo 王小波 · 《意林》
 
 ## 🏆 Highlights
 
-- 🥇 **[mikan_flutter](https://github.com/iota9star/mikan_flutter)** — 1,403 ⭐ Mikan Project (Bangumi) tracker client, a community favorite in the Flutter scene
-- 🦀 **[fjs](https://github.com/fluttercandies/fjs)** — 116 ⭐ a high-performance JavaScript runtime for Flutter, built with Rust and powered by QuickJS
-- 📺 **[dpad](https://github.com/fluttercandies/dpad)** — 60 ⭐ D-pad navigation for Flutter TV, as simple as native Android development
-- 🌸 **[sakura-dmhy](https://github.com/iota9star/sakura-dmhy)** — 37 ⭐ & 🍡 **[kisssub](https://github.com/iota9star/kisssub)** — 34 ⭐ lightweight anime-resource clients for the DMHY & 爱恋BT communities
-- 📡 **[void_signals](https://github.com/void-signals/void_signals)** — 24 ⭐ high-performance signal reactivity for Dart & Flutter, based on alien-signals
-- 📦 **20+ open-source packages** under [fluttercandies](https://github.com/fluttercandies) — caching, routing, JSON, images, layout, date-time and error-handling tooling
-- 🤖 **AI-first experiments** — [goal](https://github.com/fluttercandies/goal), [toto](https://github.com/fluttercandies/toto) and [lon](https://github.com/fluttercandies/lon): tiny, type-safe CLIs designed for agents and humans alike
+- 🥇 **1.4K+ ⭐** on mikan_flutter — the go-to Flutter client for 蜜柑计划
+- 📦 **20+ packages** shipped under the fluttercandies banner, from routing to caching
+- ⚡ **fjs** — Rust + QuickJS bringing a high-performance JS runtime into Flutter
+- 🧠 **lon** — a compact, canonical, lossless JSON encoding designed for AI-first data exchange
+- 🌏 **Community impact** — sakura-dmhy & kisssub serve anime fans across the Chinese web
 
 ## 💭 Philosophy
 
-- 🧩 *Small, sharp tools beat big, blurry ones* — most of my packages do exactly one thing well
-- 🔍 *Quality is a feature* — types, tests and docs are how code stays alive
-- 🌱 *Ship, learn, refactor* — perfect is a direction, not a checkpoint
-- ❤️ *Build for the person on the other side* — whether it's an API consumer or a touchscreen user
+- 🛡️ Type safety isn't bureaucracy — it's documentation that can never lie
+- 🔧 Ship small, sharp tools that compose beautifully
+- ⚡ Performance is a feature, and correctness is the floor
+- 🎨 Interfaces should feel inevitable, not just functional
+- 🤖 Treat AI as a pair programmer, not an autopilot
 
-## 📮 Connect With Me
+## 📧 Connect
 
-[![Email](https://img.shields.io/badge/Email-iota9star%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:iota9star@gmail.com) [![X](https://img.shields.io/badge/X-%40iota9star-000000?style=flat&logo=x&logoColor=white)](https://x.com/iota9star) [![Juejin](https://img.shields.io/badge/Juejin-Blog-1E80FF?style=flat&logo=jobstore&logoColor=white)](https://juejin.cn/user/1591748568562829)
-
-⭐️ From [iota9star](https://github.com/iota9star) — thanks for stopping by! 🚀
+- 📮 Email: [iota9star@gmail.com](mailto:iota9star@gmail.com)
+- 🐦 X: [@iota9star](https://x.com/iota9star)
+- ⛏️ Juejin: [Blog](https://juejin.cn/user/1591748568562829)
+- 🐙 GitHub: [@iota9star](https://github.com/iota9star)
