@@ -2,26 +2,26 @@
 
 **Full Stack Developer · Rust & Java Backend · Product Mindset** 🚀
 
-I build digital experiences across the whole stack — fast, correct backends on one end, delightful frontends on the other, and no excuses in between.  
+Building digital experiences across the stack — from high-performance backends to elegant frontends, with nothing sloppy hiding in between.  
 Compiling is where the work starts; *delighting* is where it ends. ✨
 
-![Profile views](https://komarev.com/ghpvc/?username=iota9star&color=blueviolet&short_icon=true)
+![viewcount](https://count.getloli.com/get/@iota9star?theme=rule34)
 
 ## 👨‍💻 About Me
 
-- 🔭 Author of [mikan_flutter](https://github.com/iota9star/mikan_flutter) — a 1.4K ⭐ Flutter client for the Mikan Project 🌸, powering seasonal-anime tracking for thousands of fans
-- 📦 Maintainer of 20+ packages under [fluttercandies](https://github.com/fluttercandies), one of the most active Flutter community orgs on GitHub
-- 🦀 Rustacean at heart — I reach for Rust whenever performance and correctness both matter, which is always
+- 🔭 Author of [mikan_flutter](https://github.com/iota9star/mikan_flutter) — a 1.4K ⭐ Flutter client for the Mikan Project 🌸, keeping thousands of anime fans on top of their seasonal watchlists
+- 📦 Active contributor to [fluttercandies](https://github.com/fluttercandies), one of GitHub's most energetic Flutter community orgs, with 20+ packages shipped
+- 🦀 Rustacean by conviction — I reach for Rust whenever performance and correctness both matter, which is always
 - ☕ Battle-hardened by Java & Spring microservices running in production
-- 🤖 AI-first developer: I build tools *for* agents (goal, toto, lon) and pair *with* agents every day
+- 🤖 AI-first engineer: I build tools *for* agents (goal, toto, lon) and pair *with* agents every day
 - 🌊 Anime RSS connoisseur — seasonal tracking is a lifestyle, not a hobby 📺
 
 ## 🎯 What I Do
 
-- ⚡ **High-performance runtimes** — embedding a QuickJS-powered engine into Flutter over Rust bridges (fjs)
+- ⚡ **High-performance runtimes** — a QuickJS-powered engine embedded in Flutter over Rust bridges (fjs)
 - 🧩 **Ecosystem packages** — routing, caching, layouts, date-time, focus traversal, SVG optimization
-- 🔄 **Reactive primitives** — void_signals brings alien-signals-grade reactivity to Dart & Flutter
-- 🤖 **AI-native tooling** — deterministic CLIs and canonical data formats built for agent workflows
+- 🔄 **Reactive primitives** — void_signals brings alien-signals-grade fine-grained reactivity to Dart & Flutter
+- 🤖 **AI-native tooling** — deterministic CLIs and canonical data formats designed for agent workflows
 - ⛓️ **Web3 exploration** — experiments across BTC, EVM, and Internet Computer
 - 📱 **Product-driven apps** — real clients solving real needs, never demos
 
@@ -44,7 +44,7 @@ BTC · EVM · IC
 
 ## 📊 Quick Stats
 
-![Stars](https://img.shields.io/badge/stars-1.8K%2B-yellow?style=flat-square&logo=github) ![Featured repos](https://img.shields.io/badge/featured_repos-24-blue?style=flat-square&logo=github) ![Forks](https://img.shields.io/badge/forks-45-green?style=flat-square&logo=git) ![Top project](https://img.shields.io/badge/top_project-1.4K_stars-155DFC?style=flat-square&logo=flutter) ![Languages](https://img.shields.io/badge/languages-5-orange?style=flat-square&logo=typescript)
+![Total stars](https://img.shields.io/badge/total_stars-1.85K%2B-fcc419?style=flat-square&logo=github) ![Featured repos](https://img.shields.io/badge/featured_repos-24-blue?style=flat-square&logo=github) ![Top project](https://img.shields.io/badge/top_project-1.4K_stars-155DFC?style=flat-square&logo=flutter) ![Languages](https://img.shields.io/badge/languages-5-orange?style=flat-square&logo=typescript) ![Orgs](https://img.shields.io/badge/orgs-2-purple?style=flat-square&logo=github)
 
 ![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=iota9star&theme=tokyonight) ![Productive time](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=iota9star&theme=tokyonight)  
 ![Repos per language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=iota9star&theme=tokyonight) ![Most commit language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=iota9star&theme=tokyonight)
@@ -55,44 +55,44 @@ BTC · EVM · IC
 
 *Sorted by ⭐ — click any card to explore* 👇
 
-[![](cards/iota9star_mikan_flutter.svg)](https://github.com/iota9star/mikan_flutter) [![](cards/fluttercandies_fjs.svg)](https://github.com/fluttercandies/fjs)  
-[![](cards/fluttercandies_dpad.svg)](https://github.com/fluttercandies/dpad) [![](cards/iota9star_sakura-dmhy.svg)](https://github.com/iota9star/sakura-dmhy)  
-[![](cards/iota9star_kisssub.svg)](https://github.com/iota9star/kisssub) [![](cards/fluttercandies_json_dart.svg)](https://github.com/fluttercandies/json_dart)  
-[![](cards/void-signals_void_signals.svg)](https://github.com/void-signals/void_signals) [![](cards/fluttercandies_hora.svg)](https://github.com/fluttercandies/hora)  
-[![](cards/fluttercandies_f_limit.svg)](https://github.com/fluttercandies/f_limit) [![](cards/fluttercandies_flexbox_layout.svg)](https://github.com/fluttercandies/flexbox_layout)  
-[![](cards/fluttercandies_env2dart.svg)](https://github.com/fluttercandies/env2dart) [![](cards/fluttercandies_svgo.svg)](https://github.com/fluttercandies/svgo)  
-[![](cards/fluttercandies_dotrix.svg)](https://github.com/fluttercandies/dotrix) [![](cards/fluttercandies_resx.svg)](https://github.com/fluttercandies/resx)  
-[![](cards/fluttercandies_dash_router.svg)](https://github.com/fluttercandies/dash_router) [![](cards/fluttercandies_meld.svg)](https://github.com/fluttercandies/meld)  
-[![](cards/fluttercandies_seeko.svg)](https://github.com/fluttercandies/seeko) [![](cards/fluttercandies_pixa.svg)](https://github.com/fluttercandies/pixa)  
-[![](cards/fluttercandies_kache.svg)](https://github.com/fluttercandies/kache) [![](cards/fluttercandies_vcard_dart.svg)](https://github.com/fluttercandies/vcard_dart)  
-[![](cards/fluttercandies_acpd.svg)](https://github.com/fluttercandies/acpd) [![](cards/fluttercandies_goal.svg)](https://github.com/fluttercandies/goal)  
-[![](cards/fluttercandies_lon.svg)](https://github.com/fluttercandies/lon) [![](cards/fluttercandies_toto.svg)](https://github.com/fluttercandies/toto)
+[![mikan_flutter](cards/iota9star_mikan_flutter.svg)](https://github.com/iota9star/mikan_flutter) [![fjs](cards/fluttercandies_fjs.svg)](https://github.com/fluttercandies/fjs)  
+[![dpad](cards/fluttercandies_dpad.svg)](https://github.com/fluttercandies/dpad) [![sakura-dmhy](cards/iota9star_sakura-dmhy.svg)](https://github.com/iota9star/sakura-dmhy)  
+[![kisssub](cards/iota9star_kisssub.svg)](https://github.com/iota9star/kisssub) [![json_dart](cards/fluttercandies_json_dart.svg)](https://github.com/fluttercandies/json_dart)  
+[![void_signals](cards/void-signals_void_signals.svg)](https://github.com/void-signals/void_signals) [![hora](cards/fluttercandies_hora.svg)](https://github.com/fluttercandies/hora)  
+[![f_limit](cards/fluttercandies_f_limit.svg)](https://github.com/fluttercandies/f_limit) [![flexbox_layout](cards/fluttercandies_flexbox_layout.svg)](https://github.com/fluttercandies/flexbox_layout)  
+[![env2dart](cards/fluttercandies_env2dart.svg)](https://github.com/fluttercandies/env2dart) [![svgo](cards/fluttercandies_svgo.svg)](https://github.com/fluttercandies/svgo)  
+[![dotrix](cards/fluttercandies_dotrix.svg)](https://github.com/fluttercandies/dotrix) [![resx](cards/fluttercandies_resx.svg)](https://github.com/fluttercandies/resx)  
+[![dash_router](cards/fluttercandies_dash_router.svg)](https://github.com/fluttercandies/dash_router) [![meld](cards/fluttercandies_meld.svg)](https://github.com/fluttercandies/meld)  
+[![seeko](cards/fluttercandies_seeko.svg)](https://github.com/fluttercandies/seeko) [![pixa](cards/fluttercandies_pixa.svg)](https://github.com/fluttercandies/pixa)  
+[![kache](cards/fluttercandies_kache.svg)](https://github.com/fluttercandies/kache) [![vcard_dart](cards/fluttercandies_vcard_dart.svg)](https://github.com/fluttercandies/vcard_dart)  
+[![acpd](cards/fluttercandies_acpd.svg)](https://github.com/fluttercandies/acpd) [![goal](cards/fluttercandies_goal.svg)](https://github.com/fluttercandies/goal)  
+[![lon](cards/fluttercandies_lon.svg)](https://github.com/fluttercandies/lon) [![toto](cards/fluttercandies_toto.svg)](https://github.com/fluttercandies/toto)
 
 ## 💡 Quote
 
-> 试玉要烧三日满，辨材须待七年期。  
-> *"True jade must sit three days in the fire; sound timber waits seven years to prove its worth."*  
-> — Bai Juyi 白居易 · 《放言五首·其三》
+> 要优秀啊，不然怎么遇见优秀的人！  
+> *"Be excellent — how else will you ever meet excellent people?"*  
+> — 网易云音乐热评 · 佚名
 
-Good software obeys the same law — real quality only reveals itself under load and over time. 🔥
+Excellence compounds: the better you build, the better the people you get to build beside. 🌱
 
 ## 🏆 Highlights
 
 - 🥇 **mikan_flutter — 1.4K ⭐** the go-to Flutter client for 蜜柑计划, trusted by thousands of anime fans
 - ⚡ **fjs — 116 ⭐** a Rust + QuickJS runtime that lets Flutter apps execute real JavaScript at native speed
 - 🎮 **dpad — 60 ⭐** gamepad-friendly focus traversal for Flutter TV and controller-driven UIs
-- 📺 **sakura-dmhy & kisssub** clean anime-torrent clients serving fans across the Chinese web
+- 📺 **sakura-dmhy (37 ⭐) & kisssub (34 ⭐)** clean anime-torrent clients serving fans across the Chinese web
 - 🔄 **void_signals** fine-grained reactive state for Dart & Flutter, from the void-signals lab
 - 📦 **20+ packages** shipped under the fluttercandies banner — from caching (kache) to SVG optimization (svgo)
 
 ## 💭 Philosophy
 
-- 🛡️ Type safety isn't bureaucracy — it's documentation that can never lie
+- 🛡️ Type safety isn't bureaucracy — it's documentation that can never drift
 - 🔧 Ship small, sharp tools that compose beautifully
 - ⚡ Performance is a feature; correctness is the floor, not the ceiling
 - 🎨 Interfaces should feel inevitable, not just functional
 - 🤖 Treat AI as a pair programmer, never an autopilot
-- ⏳ Let time and load prove the jade — ship, observe, refine
+- ⏳ Real quality reveals itself under load and over time — ship, observe, refine
 
 ## 📧 Connect
 
