@@ -2,25 +2,25 @@
 
 **Full Stack Developer · Rust & Java Backend · Product Mindset** 🚀
 
-Building digital experiences across the stack — from high-performance backends to elegant frontends, with nothing sloppy hiding in between.  
+I build digital experiences across the whole stack — high-performance backends on one end, elegant frontends on the other, and nothing sloppy hiding in between.  
 Compiling is where the work starts; *delighting* is where it ends. ✨
 
 ![viewcount](https://count.getloli.com/get/@iota9star?theme=rule34)
 
 ## 👨‍💻 About Me
 
-- 🔭 Author of [mikan_flutter](https://github.com/iota9star/mikan_flutter) — a 1.4K ⭐ Flutter client for the Mikan Project 🌸, keeping thousands of anime fans on top of their seasonal watchlists
-- 📦 Active contributor to [fluttercandies](https://github.com/fluttercandies), one of GitHub's most energetic Flutter community orgs, with 20+ packages shipped
-- 🦀 Rustacean by conviction — I reach for Rust whenever performance and correctness both matter, which is always
+- 🔭 Author of [mikan_flutter](https://github.com/iota9star/mikan_flutter) — a 1.4K+ ⭐ Flutter client for the Mikan Project 🌸, keeping thousands of anime fans on top of their seasonal watchlists
+- 📦 Long-time contributor to [fluttercandies](https://github.com/fluttercandies), one of GitHub's most energetic Flutter community orgs — 20+ packages shipped
+- 🦀 Rustacean by conviction: I reach for Rust whenever performance and correctness both matter, which is always
 - ☕ Battle-hardened by Java & Spring microservices running in production
-- 🤖 AI-first engineer: I build tools *for* agents (goal, toto, lon) and pair *with* agents every day
-- 🌊 Anime RSS connoisseur — seasonal tracking is a lifestyle, not a hobby 📺
+- 🤖 AI-first engineer — I build tools *for* agents (goal, toto, lon) and pair *with* agents every day
+- 🌊 Anime RSS connoisseur: seasonal tracking is a lifestyle, not a hobby 📺
 
 ## 🎯 What I Do
 
 - ⚡ **High-performance runtimes** — a QuickJS-powered engine embedded in Flutter over Rust bridges (fjs)
-- 🧩 **Ecosystem packages** — routing, caching, layouts, date-time, focus traversal, SVG optimization
-- 🔄 **Reactive primitives** — void_signals brings alien-signals-grade fine-grained reactivity to Dart & Flutter
+- 🔄 **Reactive primitives** — alien-signals-grade fine-grained reactivity for Dart & Flutter (void_signals)
+- 🧩 **Ecosystem packages** — routing, caching, layouts, date-time, TV focus traversal, SVG optimization
 - 🤖 **AI-native tooling** — deterministic CLIs and canonical data formats designed for agent workflows
 - ⛓️ **Web3 exploration** — experiments across BTC, EVM, and Internet Computer
 - 📱 **Product-driven apps** — real clients solving real needs, never demos
@@ -44,7 +44,7 @@ BTC · EVM · IC
 
 ## 📊 Quick Stats
 
-![Total stars](https://img.shields.io/badge/total_stars-1.85K%2B-fcc419?style=flat-square&logo=github) ![Featured repos](https://img.shields.io/badge/featured_repos-24-blue?style=flat-square&logo=github) ![Top project](https://img.shields.io/badge/top_project-1.4K_stars-155DFC?style=flat-square&logo=flutter) ![Languages](https://img.shields.io/badge/languages-5-orange?style=flat-square&logo=typescript) ![Orgs](https://img.shields.io/badge/orgs-2-purple?style=flat-square&logo=github)
+![Total stars](https://img.shields.io/badge/total_stars-1.85K%2B-fcc419?style=flat-square&logo=github) ![Featured repos](https://img.shields.io/badge/featured_repos-24-blue?style=flat-square&logo=github) ![Top project](https://img.shields.io/badge/top_project-1.4K%2B_stars-155DFC?style=flat-square&logo=flutter) ![Languages](https://img.shields.io/badge/languages-5-orange?style=flat-square&logo=typescript) ![Orgs](https://img.shields.io/badge/orgs-2-purple?style=flat-square&logo=github)
 
 ![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=iota9star&theme=tokyonight) ![Productive time](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=iota9star&theme=tokyonight)  
 ![Repos per language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=iota9star&theme=tokyonight) ![Most commit language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=iota9star&theme=tokyonight)
@@ -70,20 +70,21 @@ BTC · EVM · IC
 
 ## 💡 Quote
 
-> 要优秀啊，不然怎么遇见优秀的人！  
-> *"Be excellent — how else will you ever meet excellent people?"*  
-> — 网易云音乐热评 · 佚名
+> 我站在你左侧，却像隔着银河。  
+> *"I stand at your left side, yet it feels like a galaxy apart."*  
+> — 五月天 · 《你不是真正的快乐》 (Mayday)
 
-Excellence compounds: the better you build, the better the people you get to build beside. 🌱
+Distance is just an unsolved routing problem — and I do like routing problems. 🛰️
 
 ## 🏆 Highlights
 
-- 🥇 **mikan_flutter — 1.4K ⭐** the go-to Flutter client for 蜜柑计划, trusted by thousands of anime fans
+- 🥇 **mikan_flutter — 1.4K+ ⭐** the go-to Flutter client for 蜜柑计划, trusted by thousands of anime fans
 - ⚡ **fjs — 116 ⭐** a Rust + QuickJS runtime that lets Flutter apps execute real JavaScript at native speed
-- 🎮 **dpad — 60 ⭐** gamepad-friendly focus traversal for Flutter TV and controller-driven UIs
-- 📺 **sakura-dmhy (37 ⭐) & kisssub (34 ⭐)** clean anime-torrent clients serving fans across the Chinese web
-- 🔄 **void_signals** fine-grained reactive state for Dart & Flutter, from the void-signals lab
-- 📦 **20+ packages** shipped under the fluttercandies banner — from caching (kache) to SVG optimization (svgo)
+- 🎮 **dpad — 60 ⭐** D-pad navigation for Flutter TV that feels as simple as native Android development
+- 📺 **sakura-dmhy (37 ⭐) & kisssub (34 ⭐)** clean anime clients serving fans across the Chinese web
+- 🧰 **json_dart — 24 ⭐** template-supported JSON → Dart model generation, with a live web playground
+- 🔄 **void_signals — 24 ⭐** high-performance signal reactivity for Dart & Flutter, based on alien-signals
+- 📦 **20+ packages** shipped under the fluttercandies banner — from SWR caching (kache) to SVG optimization (svgo)
 
 ## 💭 Philosophy
 
